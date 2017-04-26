@@ -1,7 +1,6 @@
-# w3schools Bootstrap 3 Tutorial!
+# w3schools Bootstrap 3 Tutorial
 
-[](https://github.com/RHieger/bootstrap-tutorial/blob/4eed190933cabfae9c21085aa7f590ff9673b864/w3schools-bootstrap-home.png)
-
+![](https://github.com/RHieger/bootstrap-tutorial/blob/4eed190933cabfae9c21085aa7f590ff9673b864/w3schools-bootstrap-home.png)
 
 
 ## Welcome to the Bootstrap 3 Tutorial Wiki
