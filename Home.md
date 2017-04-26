@@ -1,6 +1,10 @@
-## w3schools Bootstrap 3 Tutorial
+# w3schools Bootstrap 3 Tutorial
 
-### Welcome to the Bootstrap 3 Tutorial Wiki
+## Welcome to the Bootstrap 3 Tutorial Wiki
+
+### [Bootstrap References]()
+
+This page lists reference resources available online for further reading on Bootstrap.
 
 ***
 
