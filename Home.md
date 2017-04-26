@@ -4,4 +4,4 @@
 
 ***
 
-[Return to Repository](https://github.com/RHieger/botstrap-tutorial)  
+[Return to Repository](https://github.com/RHieger/bootstrap-tutorial)  
